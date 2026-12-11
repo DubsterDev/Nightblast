@@ -149,7 +149,7 @@ class Alert : ComponentActivity() {
                         text = message,
                         sender = sender,
                         onClose = {
-                            finish()
+                            finishAndRemoveTask()
                         },
                         isPlaying,
                         {
