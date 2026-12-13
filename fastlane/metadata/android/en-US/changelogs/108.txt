@@ -1,0 +1,1 @@
+Made the alert disappear from the recents screen when the close button is clicked and added a way for other apps to show a Nightblast alert by asking for a runtime permission. 
