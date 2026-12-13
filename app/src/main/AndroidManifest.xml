@@ -63,18 +63,16 @@
             android:label="@string/title_activity_alert"
             android:theme="@style/Theme.Nightblast.TransparentDialog"
             android:windowSoftInputMode="adjustResize" />
-        <activity
-            android:name=".ExternalAlert"
+
+        <receiver
+            android:name=".ExternalAlertReceiver"
+            android:enabled="true"
             android:exported="true"
-            android:label="@string/title_activity_alert"
-            android:theme="@style/Theme.Nightblast.TransparentDialog"
-            android:windowSoftInputMode="adjustResize"
             android:permission="com.hazelhope.dubster.nightblast.SHOW_ALERT">
             <intent-filter>
                 <action android:name="com.hazelhope.dubster.nightblast.SHOW_ALERT" />
-                <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
-        </activity>
+        </receiver>
     </application>
 
 </manifest>
